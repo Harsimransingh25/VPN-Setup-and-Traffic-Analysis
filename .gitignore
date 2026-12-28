@@ -1,0 +1,17 @@
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Sensitive VPN configuration
+ta.key
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Linux temporary files
+*~
+.DS_Store
